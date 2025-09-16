@@ -1,0 +1,135 @@
+:root {
+  --primary-bg: #181c24;
+  --secondary-bg: #232837;
+  --accent: #3d8bfd;
+  --text: #f0f4f8;
+  --card-bg: #212534;
+  --header-bg: #12151e;
+  --shadow: 0 4px 32px 0 rgba(40,53,80,.3);
+  --border-radius: 14px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: var(--primary-bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+header {
+  background: var(--header-bg);
+  padding: 32px 0 16px 0;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+header h1 {
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+
+nav {
+  margin-top: 8px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  margin: 0 18px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 48px;
+}
+
+h2 {
+  color: var(--accent);
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.project-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  border-radius: var(--border-radius);
+  padding: 24px 20px;
+  min-width: 250px;
+  max-width: 300px;
+  flex: 1 1 260px;
+  margin-bottom: 18px;
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  border: 1.5px solid var(--accent);
+}
+
+.project-card h3 {
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #b1bad3;
+}
+
+.project-card a {
+  color: var(--accent);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+footer {
+  background: var(--header-bg);
+  text-align: center;
+  padding: 22px 0 12px 0;
+  color: #7b8dbb;
+  font-size: 1rem;
+  letter-spacing: 2px;
+}
+
+#about p, #contact p {
+  font-size: 1.1rem;
+  color: #d4e1ff;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 700px) {
+  main {
+    padding: 8px;
+  }
+  .project-list {
+    flex-direction: column;
+    gap: 0;
+  }
+}
